@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examenes furiosos</title>
+</head>
+<body>
+    <h1>EXAMENES FURIOSOS (como este)</h1>
+
+    <form onsubmit="return false">
+        <p>Asignatura: <input type="text" id="asignatura"></p>
+        <p>Comentario: <input type="text" id="comentario"></p>
+        <p>Duración del examen (en minutos): <input type="number" id="duracionMin"></p>
+        <p>Fecha del examen: <input type="date" id="fechaExamen"></p>
+        <button id="btnAnadir" type="submit">AÑADIR EXAMEN</button>
+        <input type="reset">
+    </form>
+    <br>
+
+    <!-- Botones de filtro -->
+    <button id="btnTodos">Ver todos</button>
+    <button id="btnProximos">Próximos (7 días)</button>
+    <button id="btnRecientes">10 más recientes</button>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Asignatura</th>
+                <th>Comentario</th>
+                <th>Duración (min)</th>
+                <th>Fecha</th>
+                <th>Presentados</th>
+                <th>Suspensos</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="cuerpoTabla">
+            <!-- Rellenado automáticamente por JS -->
+        </tbody>
+    </table>
+    <br>
+    <hr>
+
+    <p id="media">No hay datos para realizar la media de asistencia</p>
+
+    <script src="script.js"></script>
+</body>
+</html>

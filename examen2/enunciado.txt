@@ -1,0 +1,29 @@
+Un cliente,"Junio C.S.l.", necesita que le montemos un panel de control en el
+navegador para gestionar los exámenes.
+Necesitan una pantalla donde puedan registrar un examen nuevo introduciendo su
+asignatura, Un comentario sobre qué consiste, su duración en minutos y la fecha
+exacta en la que se realizará(solo el día, no se registran las horas y minutos).
+Una vez registrado, el examen debe aparecer en una tabla mostrando los valores
+previamente introducidos y dos valores de presentados y suspendidos. Estos
+valores estarán a 0 en el momento de registrarse.
+Para editarlos nos han pedido unos botones en cada fila, las acciones de los
+botones son: una para modificar presentados, otro para modificar suspendidos y uno
+último para eliminar la prueba.
+Para que funcionen los dos primeros botones es necesario que la prueba se haya
+realizado, es decir, su fecha de realización debe ser anterior o igual a la fecha
+actual.
+Cabe destacar que el número máximo de alumnos que puede tener una materia es
+de 30, es decir, el número de alumnos presentados nunca puede exceder ese valor,
+y como es lógico nunca podemos encontrar que haya mas suspendidos que
+presentados.
+Para ellos es vital tener un recuadro bien visible que les calcule el "Media de
+asistencia", que consiste en sumar todos los presentados de los exámenes visibles
+y dividirlos entre el número de exámenes visibles existentes.
+Les gustaria un panel de acceso rápido encima de la tabla para filtrar la vista:
+quieren poder ver "Todas las pruebas", otro para visualizar las "más próximas'(plazo de 7 dias respecto a la fecha actual) y un último que muestre las 10 pruebas
+realizadas más recientes.
+Nos han pedido que la eliminación sea con seguridad, requiriendo la fecha de la
+prueba a eliminar {se recomienda el uso de identificadores ocultos para facilitar el
+proceso}.
+Cómo son buenos profesores, nos han pedido que la aplicación nunca deje registrar
+una prueba si ya existe una en ese día.
